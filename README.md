@@ -199,8 +199,10 @@ The complete ML pipeline includes:
 ## 📝 Author
 
 **Mahbub Ul Alam Bhuiyan**
-- Email: nibirbhuiyan18@gmail.com
-- Project: Final Assignment for ML Course
+- **Email**: [nibirbhuiyan18@gmail.com](nibirbhuiyan18@gmail.com)
+- **LinkedIn**: [linkedin.com/in/mahbub-ul-alam-bhuiyan-289bb8294](linkedin.com/in/mahbub-ul-alam-bhuiyan-289bb8294)
+- **GitHub**: [https://github.com/Mahbub0001](https://github.com/Mahbub0001)
+
 
 ## 📄 License
 
